@@ -1,20 +1,57 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+ÉCLAT
 
-# Run and deploy your AI Studio app
+An Artful Dining Experience.
 
-This contains everything you need to run your app locally.
+ÉCLAT is a premium restaurant website concept designed to capture the elegance of fine dining through immersive visuals, refined typography, and cinematic interactions.
 
-View your app in AI Studio: https://ai.studio/apps/91ffc197-c903-4934-b51c-a1b93aa28bfc
+Inspired by the art of gastronomy, ÉCLAT combines sophisticated design with modern web technologies to create an engaging digital dining experience.
 
-## Run Locally
+✦ Experience
 
-**Prerequisites:**  Node.js
+- Elegant, luxury-inspired interface
+- Cinematic scroll-based animations
+- Immersive visual storytelling
+- Interactive website sections
+- Smooth transitions and motion effects
+- Responsive design
+- Refined typography and visual hierarchy
 
+🎨 Design Philosophy
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+ÉCLAT is built around the idea that dining is more than food — it is an experience.
+
+The website reflects this philosophy through:
+
+- Minimal and sophisticated layouts
+- Rich visual presentation
+- Atmospheric imagery
+- Thoughtful motion design
+- Attention to every detail
+
+⚡ Technology Stack
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- GSAP
+- GSAP ScrollTrigger
+- JavaScript
+
+🌐 Live Experience
+
+https://eclat-dining.netlify.app/
+
+👩🏻‍💻 Development
+
+Designed and developed by Hafsa Waheed.
+
+- GitHub: https://github.com/Hafsa-Waheed18
+- Email: hafsawaheed1803@gmail.com
+
+---
+
+ÉCLAT
+Where elegance meets experience.
+
+© 2026 ÉCLAT. All rights reserved.
